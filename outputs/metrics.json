@@ -1,0 +1,13 @@
+{
+  "compressed_shape_hw": [
+    120,
+    200
+  ],
+  "compression_factor": 10,
+  "mse": 0.0015783564886078238,
+  "psnr": 28.0179500579834,
+  "ssim": 0.8687096238136292,
+  "patch_inference": false,
+  "patch_size": null,
+  "overlap": null
+}
